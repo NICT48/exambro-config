@@ -1,0 +1,19 @@
+{
+  "schema_version": "2.4.0",
+  "active": true,
+  "license_type": "dual_platform",
+  "allowed_platforms": [
+    "android",
+    "windows"
+  ],
+  "school_name": "UPT SMAN UNGGUL NINU",
+  "top_bar_title": "EXAMBRO • UPT SMAN UNGGUL NINU",
+  "school_tagline": "Aplikasi Ujian Digital Resmi Berbasis Android & Windows",
+  "exam_title": "Asesmen Sumatif Akhir Semester",
+  "theme_color": "#0d47a1",
+  "auto_adaptive_web_theme": true,
+  "default_exam_url": "https://classroom.google.com",
+  "admin_pin_hash": "69946eb352644f7ba5ba59dcad0512a908e75100c98f1067eaffdc00592b383e",
+  "start_exam_voice_text": "Telah memulai ujian menggunakan Exambro.",
+  "sig": "zyD5AUCCw5Z0fssebfAfYPH/ZvZQsQOabqPk3463rH/zHPzYxjO6n9/8rhk8yPcOdgM0ZK/J1YK1guk3A/8k5Q=="
+}

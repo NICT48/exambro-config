@@ -1,0 +1,20 @@
+{
+  "schema_version": "2.3.0",
+  "active": true,
+  "license_type": "dual_platform",
+  "allowed_platforms": [
+    "android",
+    "windows"
+  ],
+  "trial_days": 1,
+  "school_name": "EXAMBRO MODE DEMO (UJI COBA)",
+  "top_bar_title": "EXAMBRO \u2022 MODE DEMO 24 JAM",
+  "school_tagline": "Uji Coba Aplikasi Ujian Digital Resmi (Berlaku 1 \u00d7 24 Jam)",
+  "exam_title": "Simulasi Asesmen Digital (Mode Demo)",
+  "theme_color": "#0D47A1",
+  "auto_adaptive_web_theme": true,
+  "default_exam_url": "https://classroom.google.com",
+  "admin_pin_hash": "f039f27f27518641e3703f20199b4d800f48ef74c329f20b68bf84c6fddf5c03",
+  "start_exam_voice_text": "Telah memulai simulasi ujian menggunakan Exambro.",
+  "sig": "yAi4etiP6lVMc/i5diHBOO9CjKvpKBM6nJE1CuJ9gYwzWEXD1kIAo/D76iK2SwtH8oYJg+MtydKehf9JV1kqRQ=="
+}
